@@ -1,116 +1,116 @@
-EYE3 channel catalogue, 2026-11-09T13:22:13Z
+EYE3 channel catalogue, 2026-11-16T13:09:15Z
 source: https://iptv-org.github.io/iptv/index.m3u + https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
-channels: 7928 (https: 6700)
+channels: 8036 (https: 6872)
 
 by category
-  News             667
-  General          2245
-  Entertainment    582
-  Movies           450
-  Series           325
-  Sports           247
-  Music            600
-  Kids             214
-  Documentary      159
-  Lifestyle        78
+  News             688
+  General          2249
+  Entertainment    585
+  Movies           463
+  Series           326
+  Sports           255
+  Music            583
+  Kids             225
+  Documentary      156
+  Lifestyle        79
   Culture          117
-  Comedy           125
-  Animation        132
-  Business         56
-  Education        116
+  Comedy           127
+  Animation        131
+  Business         58
+  Education        114
   Science          5
-  Religious        540
+  Religious        568
   Travel           32
-  Cooking          49
-  Outdoor          56
-  Weather          14
+  Cooking          52
+  Outdoor          55
+  Weather          12
   Family           33
-  Classic          72
-  Legislative      95
+  Classic          86
+  Legislative      94
   Public           2
   Relax            5
   Shop             56
-  Auto             26
-  Other            830
+  Auto             25
+  Other            855
 
-checked 11328 streams, kept 7928. Why the others were dropped
-    749  not found (404, 410: link is dead)
-    735  no answer in time
-    575  cannot connect (DNS / refused / reset)
-    552  refused / blocked (403, 451: often a country block from the US test server)
-    229  invalid HTTPS certificate
-    171  answered, but not a video playlist
-     82  not found (404, 410: link is dead) [at the variant step]
-     65  server error (5xx)
+checked 11346 streams, kept 8036. Why the others were dropped
+    773  not found (404, 410: link is dead)
+    721  no answer in time
+    560  refused / blocked (403, 451: often a country block from the US test server)
+    440  cannot connect (DNS / refused / reset)
+    231  invalid HTTPS certificate
+    164  answered, but not a video playlist
+     92  server error (5xx)
+     84  not found (404, 410: link is dead) [at the variant step]
      58  refused / blocked (403, 451: often a country block from the US test server) [at the segment step]
-     49  other HTTP answer
-     34  other problem
-     25  not found (404, 410: link is dead) [at the segment step]
+     45  other HTTP answer
+     40  other problem
+     33  not found (404, 410: link is dead) [at the segment step]
      16  playlist has no video segments
-     15  no answer in time [at the variant step]
-     10  cannot connect (DNS / refused / reset) [at the variant step]
+     12  no answer in time [at the variant step]
+      8  cannot connect (DNS / refused / reset) [at the variant step]
       7  no answer in time [at the segment step]
-      6  other HTTP answer [at the segment step]
-      4  other problem [at the variant step]
-      4  server error (5xx) [at the variant step]
+      6  other problem [at the variant step]
+      5  server error (5xx) [at the variant step]
       4  cannot connect (DNS / refused / reset) [at the segment step]
-      3  server error (5xx) [at the segment step]
       3  refused / blocked (403, 451: often a country block from the US test server) [at the variant step]
       3  other HTTP answer [at the variant step]
-      1  video segment was empty
+      2  server error (5xx) [at the segment step]
+      2  other HTTP answer [at the segment step]
+      1  other problem [at the segment step]
 
 countries with the most refused/blocked streams (likely geo-restricted)
-  US   84
-  IT   44
-  ES   37
-  IN   37
-  RU   37
-  KZ   25
+  US   89
+  IT   42
+  ES   36
+  IN   32
+  TR   29
+  FR   29
   DE   22
-  UK   20
-  MX   19
-  BR   17
-  FR   15
-  NL   12
+  BR   21
+  UK   21
+  MX   20
+  RU   18
+  KZ   13
 
 by country (top 40)
-  US   1510
-  IN   566
-  IT   384
+  US   1578
+  IN   595
+  IT   382
   SE   374
-  DE   343
-  RU   288
-  CL   171
-  DO   169
-  PL   165
-  ES   151
-  ??   147
-  BR   140
-  FR   140
+  DE   349
+  RU   290
+  DO   179
+  CL   170
+  PL   160
+  ES   150
+  ??   146
+  PE   140
+  RO   140
   UK   139
-  AR   132
-  RO   132
-  PE   126
-  NL   119
-  MX   107
-  TR   107
-  CA   105
-  HU   105
-  IR   95
-  CO   94
-  CN   86
-  GR   77
-  ID   76
-  UA   75
-  CZ   67
-  VN   63
-  KR   60
-  VE   57
-  PY   53
-  TH   50
-  IQ   49
-  CR   48
-  EC   48
-  HN   43
+  AR   138
+  FR   135
+  BR   126
+  NL   118
+  TR   115
+  CA   109
+  MX   99
+  IR   96
+  CN   87
+  CO   87
+  UA   80
+  GR   76
+  HU   73
+  VN   73
+  ID   72
+  CZ   66
+  KR   62
+  EC   51
+  PY   51
+  TH   51
+  VE   50
+  IQ   48
+  CR   45
   SA   43
-  PK   40
+  HN   42
+  PK   41
