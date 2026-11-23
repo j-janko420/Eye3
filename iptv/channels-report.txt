@@ -1,116 +1,116 @@
-EYE3 channel catalogue, 2026-11-16T13:09:15Z
+EYE3 channel catalogue, 2026-11-23T15:20:58Z
 source: https://iptv-org.github.io/iptv/index.m3u + https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
-channels: 8036 (https: 6872)
+channels: 8032 (https: 6914)
 
 by category
-  News             688
-  General          2249
-  Entertainment    585
-  Movies           463
-  Series           326
-  Sports           255
-  Music            583
-  Kids             225
-  Documentary      156
-  Lifestyle        79
-  Culture          117
-  Comedy           127
-  Animation        131
+  News             700
+  General          2327
+  Entertainment    577
+  Movies           441
+  Series           311
+  Sports           261
+  Music            581
+  Kids             205
+  Documentary      150
+  Lifestyle        78
+  Culture          127
+  Comedy           118
+  Animation        115
   Business         58
-  Education        114
-  Science          5
-  Religious        568
-  Travel           32
-  Cooking          52
-  Outdoor          55
-  Weather          12
-  Family           33
-  Classic          86
-  Legislative      94
+  Education        119
+  Science          6
+  Religious        580
+  Travel           31
+  Cooking          48
+  Outdoor          51
+  Weather          16
+  Family           28
+  Classic          62
+  Legislative      101
   Public           2
-  Relax            5
-  Shop             56
-  Auto             25
-  Other            855
+  Relax            7
+  Shop             55
+  Auto             29
+  Other            848
 
-checked 11346 streams, kept 8036. Why the others were dropped
-    773  not found (404, 410: link is dead)
-    721  no answer in time
-    560  refused / blocked (403, 451: often a country block from the US test server)
-    440  cannot connect (DNS / refused / reset)
-    231  invalid HTTPS certificate
-    164  answered, but not a video playlist
-     92  server error (5xx)
-     84  not found (404, 410: link is dead) [at the variant step]
-     58  refused / blocked (403, 451: often a country block from the US test server) [at the segment step]
-     45  other HTTP answer
-     40  other problem
-     33  not found (404, 410: link is dead) [at the segment step]
-     16  playlist has no video segments
-     12  no answer in time [at the variant step]
+checked 11290 streams, kept 8032. Why the others were dropped
+    752  not found (404, 410: link is dead)
+    667  no answer in time
+    634  refused / blocked (403, 451: often a country block from the US test server)
+    438  cannot connect (DNS / refused / reset)
+    245  invalid HTTPS certificate
+    107  answered, but not a video playlist
+     87  server error (5xx)
+     86  not found (404, 410: link is dead) [at the variant step]
+     46  other HTTP answer
+     45  refused / blocked (403, 451: often a country block from the US test server) [at the segment step]
+     37  other problem
+     30  not found (404, 410: link is dead) [at the segment step]
+     22  playlist has no video segments
+     17  no answer in time [at the variant step]
+      9  other HTTP answer [at the segment step]
       8  cannot connect (DNS / refused / reset) [at the variant step]
-      7  no answer in time [at the segment step]
-      6  other problem [at the variant step]
+      6  no answer in time [at the segment step]
       5  server error (5xx) [at the variant step]
+      4  refused / blocked (403, 451: often a country block from the US test server) [at the variant step]
       4  cannot connect (DNS / refused / reset) [at the segment step]
-      3  refused / blocked (403, 451: often a country block from the US test server) [at the variant step]
+      3  server error (5xx) [at the segment step]
       3  other HTTP answer [at the variant step]
-      2  server error (5xx) [at the segment step]
-      2  other HTTP answer [at the segment step]
-      1  other problem [at the segment step]
+      2  other problem [at the variant step]
+      1  video segment was empty
 
 countries with the most refused/blocked streams (likely geo-restricted)
-  US   89
-  IT   42
-  ES   36
+  RU   94
+  IT   40
+  UA   36
   IN   32
-  TR   29
-  FR   29
-  DE   22
+  TR   31
+  KZ   30
+  US   25
+  ES   24
+  DE   21
   BR   21
-  UK   21
   MX   20
-  RU   18
-  KZ   13
+  UK   20
 
 by country (top 40)
-  US   1578
-  IN   595
-  IT   382
-  SE   374
-  DE   349
-  RU   290
-  DO   179
-  CL   170
-  PL   160
-  ES   150
-  ??   146
-  PE   140
-  RO   140
-  UK   139
-  AR   138
-  FR   135
-  BR   126
+  US   1608
+  IN   617
+  IT   385
+  DE   339
+  RU   289
+  SE   264
+  DO   195
+  CL   172
+  PL   167
+  FR   158
+  PE   143
+  RO   143
+  ??   141
+  UK   140
+  ES   137
+  AR   130
+  BR   122
   NL   118
-  TR   115
-  CA   109
-  MX   99
-  IR   96
-  CN   87
-  CO   87
-  UA   80
-  GR   76
-  HU   73
-  VN   73
-  ID   72
+  TR   109
+  CA   108
+  MX   103
+  HU   102
+  IR   99
+  CO   93
+  CN   89
+  ID   77
+  GR   72
   CZ   66
+  UA   66
   KR   62
-  EC   51
-  PY   51
+  BO   57
+  VN   56
+  VE   54
   TH   51
-  VE   50
-  IQ   48
-  CR   45
+  EC   50
+  IQ   49
+  PY   47
+  CR   46
+  HN   43
   SA   43
-  HN   42
-  PK   41
