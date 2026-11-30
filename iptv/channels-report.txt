@@ -1,116 +1,116 @@
-EYE3 channel catalogue, 2026-11-23T15:20:58Z
+EYE3 channel catalogue, 2026-11-30T04:46:58Z
 source: https://iptv-org.github.io/iptv/index.m3u + https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
-channels: 8032 (https: 6914)
+channels: 8142 (https: 6969)
 
 by category
-  News             700
-  General          2327
-  Entertainment    577
-  Movies           441
-  Series           311
-  Sports           261
-  Music            581
-  Kids             205
-  Documentary      150
-  Lifestyle        78
-  Culture          127
+  News             721
+  General          2325
+  Entertainment    606
+  Movies           445
+  Series           309
+  Sports           274
+  Music            575
+  Kids             220
+  Documentary      164
+  Lifestyle        84
+  Culture          123
   Comedy           118
   Animation        115
-  Business         58
-  Education        119
-  Science          6
-  Religious        580
-  Travel           31
-  Cooking          48
+  Business         59
+  Education        112
+  Science          7
+  Religious        570
+  Travel           34
+  Cooking          52
   Outdoor          51
   Weather          16
-  Family           28
-  Classic          62
-  Legislative      101
-  Public           2
+  Family           30
+  Classic          61
+  Legislative      95
+  Public           3
   Relax            7
   Shop             55
-  Auto             29
-  Other            848
+  Auto             31
+  Other            880
 
-checked 11290 streams, kept 8032. Why the others were dropped
-    752  not found (404, 410: link is dead)
-    667  no answer in time
-    634  refused / blocked (403, 451: often a country block from the US test server)
-    438  cannot connect (DNS / refused / reset)
+checked 11366 streams, kept 8142. Why the others were dropped
+    751  not found (404, 410: link is dead)
+    716  no answer in time
+    664  refused / blocked (403, 451: often a country block from the US test server)
+    374  cannot connect (DNS / refused / reset)
     245  invalid HTTPS certificate
-    107  answered, but not a video playlist
-     87  server error (5xx)
-     86  not found (404, 410: link is dead) [at the variant step]
+     88  not found (404, 410: link is dead) [at the variant step]
+     75  answered, but not a video playlist
+     67  server error (5xx)
      46  other HTTP answer
-     45  refused / blocked (403, 451: often a country block from the US test server) [at the segment step]
-     37  other problem
-     30  not found (404, 410: link is dead) [at the segment step]
-     22  playlist has no video segments
-     17  no answer in time [at the variant step]
-      9  other HTTP answer [at the segment step]
-      8  cannot connect (DNS / refused / reset) [at the variant step]
-      6  no answer in time [at the segment step]
-      5  server error (5xx) [at the variant step]
-      4  refused / blocked (403, 451: often a country block from the US test server) [at the variant step]
-      4  cannot connect (DNS / refused / reset) [at the segment step]
-      3  server error (5xx) [at the segment step]
-      3  other HTTP answer [at the variant step]
-      2  other problem [at the variant step]
+     36  refused / blocked (403, 451: often a country block from the US test server) [at the segment step]
+     34  not found (404, 410: link is dead) [at the segment step]
+     31  other problem
+     28  no answer in time [at the variant step]
+     20  playlist has no video segments
+     13  no answer in time [at the segment step]
+      7  cannot connect (DNS / refused / reset) [at the variant step]
+      5  cannot connect (DNS / refused / reset) [at the segment step]
+      4  other problem [at the variant step]
+      4  server error (5xx) [at the segment step]
+      4  server error (5xx) [at the variant step]
+      4  other HTTP answer [at the variant step]
+      4  other HTTP answer [at the segment step]
+      3  refused / blocked (403, 451: often a country block from the US test server) [at the variant step]
       1  video segment was empty
 
 countries with the most refused/blocked streams (likely geo-restricted)
-  RU   94
-  IT   40
+  RU   83
+  US   82
+  IT   38
   UA   36
-  IN   32
-  TR   31
   KZ   30
-  US   25
-  ES   24
-  DE   21
-  BR   21
-  MX   20
-  UK   20
+  TR   28
+  IN   27
+  DE   24
+  MX   22
+  ES   20
+  BR   20
+  UK   19
 
 by country (top 40)
-  US   1608
-  IN   617
-  IT   385
-  DE   339
-  RU   289
-  SE   264
-  DO   195
-  CL   172
-  PL   167
-  FR   158
-  PE   143
-  RO   143
+  US   1614
+  IN   668
+  IT   373
+  DE   334
+  RU   302
+  SE   260
+  DO   198
+  PL   180
+  CL   164
+  RO   163
+  ES   157
+  FR   155
+  UK   146
   ??   141
-  UK   140
-  ES   137
-  AR   130
-  BR   122
-  NL   118
-  TR   109
-  CA   108
-  MX   103
-  HU   102
-  IR   99
-  CO   93
-  CN   89
-  ID   77
-  GR   72
+  PE   133
+  BR   129
+  AR   124
+  TR   120
+  CA   110
+  NL   109
+  HU   101
+  MX   96
+  IR   94
+  CN   90
+  CO   88
+  ID   80
+  GR   76
+  VN   76
   CZ   66
-  UA   66
-  KR   62
-  BO   57
-  VN   56
+  UA   64
+  KR   63
   VE   54
-  TH   51
-  EC   50
-  IQ   49
-  PY   47
+  TH   53
+  IQ   50
+  BO   49
+  EC   48
+  SA   47
   CR   46
-  HN   43
-  SA   43
+  AE   42
+  PY   42
